@@ -24,7 +24,6 @@ public class StudentRestController {
     }
 
 
-
     @PostMapping("student")
     @ResponseStatus(HttpStatus.CREATED)
     public Student postStudent(@RequestBody Student student) {
